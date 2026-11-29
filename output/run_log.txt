@@ -1,0 +1,39 @@
+Transactions (orders): 1418
+Min support 0.0045 = itemset in at least 6.4 orders
+
+Association rules found: 5459
+
+Top 10 rules by confidence:
+  Rule: ['Chocolate Peppermint Stick Bar'] -> ['Imported Mineral Water']
+        Support: 0.0049  Confidence: 1.000  Lift: 202.57
+  Rule: ['Imported Mineral Water'] -> ['Chocolate Peppermint Stick Bar']
+        Support: 0.0049  Confidence: 1.000  Lift: 202.57
+  Rule: ['Organic Cottage Cheese Blueberry Acai Chia'] -> ['Organic Strawberry Chia Lowfat 2% Cottage Cheese']
+        Support: 0.0056  Confidence: 1.000  Lift: 177.25
+  Rule: ['Organic Strawberry Chia Lowfat 2% Cottage Cheese'] -> ['Organic Cottage Cheese Blueberry Acai Chia']
+        Support: 0.0056  Confidence: 1.000  Lift: 177.25
+  Rule: ['Antimo Caputo Flour', 'Strawberry Preserves'] -> ['Hazelnut Bite Size Wafer Cookies']
+        Support: 0.0049  Confidence: 1.000  Lift: 177.25
+  Rule: ['Light and Lean Quinoa Black Beans with Butternut Squash and Chard', 'Organic Cottage Cheese Blueberry Acai Chia'] -> ['Organic Strawberry Chia Lowfat 2% Cottage Cheese']
+        Support: 0.0049  Confidence: 1.000  Lift: 177.25
+  Rule: ['Light and Lean Quinoa Black Beans with Butternut Squash and Chard', 'Organic Strawberry Chia Lowfat 2% Cottage Cheese'] -> ['Organic Cottage Cheese Blueberry Acai Chia']
+        Support: 0.0049  Confidence: 1.000  Lift: 177.25
+  Rule: ['Organic String Cheese'] -> ['Pistachios']
+        Support: 0.0056  Confidence: 1.000  Lift: 157.56
+  Rule: ['Gluten Free Mushroom Risotto Bowl', 'Vanilla Skyr Nonfat Yogurt'] -> ['Organic Dried Granny Apple Chips']
+        Support: 0.0049  Confidence: 1.000  Lift: 157.56
+  Rule: ['Organic String Cheese'] -> ['Original Beef Jerky', 'Pistachios']
+        Support: 0.0056  Confidence: 1.000  Lift: 157.56
+
+Predictions for the test baskets:
+  Basket: ['Dark Chocolate Minis', 'Organic Pink Lemonade Bunny Fruit Snacks', 'Peach-Pear Sparkling Water']
+    Item4 = Sparkling Water, Natural Mango Essenced   [['Dark Chocolate Minis', 'Organic Pink Lemonade Bunny Fruit Snacks', 'Peach-Pear Sparkling Water'] -> Sparkling Water, Natural Mango Essenced] confidence 0.937, lift 70.0
+    Item5 = Organic Heritage Flakes Cereal   [['Organic Pink Lemonade Bunny Fruit Snacks', 'Peach-Pear Sparkling Water'] -> Organic Heritage Flakes Cereal] confidence 0.789, lift 25.4
+
+Validation (80/20 split, hide one item per test order):
+  test_orders: 267
+  hit@2: 0.131
+  popularity_baseline_hit@2: 0.034
+  orders_with_a_rule: 0.820
+
+Saved: output/association_rules.csv, output/test_predictions.csv, output/rules_scatter.png
